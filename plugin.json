@@ -1,0 +1,36 @@
+{
+  "name": "mobile-toolkit",
+  "version": "1.0.0",
+  "description": "React Native (Expo) and Flutter guidance: navigation, state, native modules, performance and store readiness.",
+  "author": {
+    "name": "Aotus"
+  },
+  "license": "MIT",
+  "skills": "skills",
+  "commands": "commands",
+  "aotus": {
+    "apps": [
+      "ide",
+      "agent",
+      "cli"
+    ],
+    "minVersions": {
+      "ide": "1.3.10",
+      "agent": "1.1.8",
+      "cli": "1.1.10"
+    },
+    "categories": [
+      "Mobile",
+      "Frontend"
+    ],
+    "icon": "icon.svg",
+    "capuchinPreferred": [
+      "commands/mobile-review.md"
+    ]
+  },
+  "homepage": "https://github.com/AotusAI/mobile-toolkit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AotusAI/mobile-toolkit.git"
+  }
+}
